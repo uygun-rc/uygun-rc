@@ -2,7 +2,7 @@
 
 Ankara Üniversitesi'nde Bilgisayar Teknolojisi öğrencisiyim. Teleperformance ve TurkNet'te 3 yılı aşkın müşteri hizmetleri deneyimim var.
 Müşterilerle çalışırken gördüğüm sorunları React, JavaScript ve Firebase ile yazdığım uygulamalarla çözüyorum.
-Şu an kariyer aramı kendimi geliştirmeye ayırıyorum ve İzmir'de (hibrit veya uzaktan) **junior yazılım (frontend), teknik destek veya IT** rollerine açığım.
+Şu an kariyer aramı kendimi geliştirmeye ayırıyorum.
 
 - 🌐 Portfolyo: [rcuygun.art](https://rcuygun.art)
 - 🎬 Yan uğraşım: kod editörü görünümlü şarkı sözü videoları ([u.ygunart](https://www.instagram.com/u.ygunart/))
@@ -14,7 +14,7 @@ Müşterilerle çalışırken gördüğüm sorunları React, JavaScript ve Fireb
 | --- | --- | --- |
 | [Mola Sırası](https://github.com/uygun-rc/mola-sirasi) | İki firmanın ekiplerinin her gün kullandığı gerçek zamanlı mola sırası: Google ile giriş, yönetici paneli, transfer talepleri, ihlal raporu | React, Firebase Realtime DB, Auth, Hosting |
 | [Su Sipariş](https://github.com/uygun-rc/su-siparis) | Su bayisi için sipariş, teslimat, kasa ve fiyat yönetimi; Android uygulaması | React, TypeScript, Tailwind, Capacitor |
-| [Düğün Foto Paylaşım](https://github.com/uygun-rc/dugun-foto-paylasim) | Gerçek bir düğünde kullanıldı: misafirler QR kodla fotoğraf yükler, fotoğraflar Telegram botuyla çiftin özel grubuna HD düşer | React, Vite, Telegram Bot API, Firebase Hosting |
+| [Düğün Fotoğraf Paylaşım](https://github.com/uygun-rc/dugun-foto-paylasim) | Gerçek bir düğünde kullanıldı: misafirler QR kodla fotoğraf yükler, fotoğraflar Telegram botuyla çiftin özel grubuna HD düşer | React, Vite, Telegram Bot API, Firebase Hosting |
 | [Çağrı Kuyruğu](https://github.com/uygun-rc/cagri-kuyrugu) | Çağrı merkezi deneyimimden doğan tarayıcı oyunu: çağrıları müşteri kapatmadan doğru departmana aktar. [Oyna](https://uygun-rc.github.io/cagri-kuyrugu/) | React, TypeScript, Vite, Vitest |
 
 ## Kullandığım araçlar
