@@ -6,7 +6,7 @@ React, TypeScript ve Firebase ile gerçek kullanıcıların işine yarayan web v
 
 - 🌐 Portfolyo: [rcuygun.art](https://rcuygun.art)
 - 🎬 Yan uğraşım: kod editörü görünümlü şarkı sözü videoları ([u.ygunart](https://www.instagram.com/u.ygunart/))
-- 📫 Ulaşmak için: [LinkedIn](https://www.linkedin.com/in/recep-can-uygun-02182130a/) · [e-posta](mailto:recep_can_35@hotmail.com)
+- 📫 Ulaşmak için: [LinkedIn](https://www.linkedin.com/in/recep-can-uygun-02182130a/) · [E-posta](mailto:recep_can_35@hotmail.com)
 
 ## Öne çıkan projeler
 
