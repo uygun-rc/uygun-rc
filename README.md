@@ -15,6 +15,7 @@ Müşterilerle çalışırken gördüğüm sorunları React, JavaScript ve Fireb
 | [Mola Sırası](https://github.com/uygun-rc/mola-sirasi) | İki firmanın ekiplerinin her gün kullandığı gerçek zamanlı mola sırası: Google ile giriş, yönetici paneli, transfer talepleri, ihlal raporu | React, Firebase Realtime DB, Auth, Hosting |
 | [Su Sipariş](https://github.com/uygun-rc/su-siparis) | Su bayisi için sipariş, teslimat, kasa ve fiyat yönetimi; Android uygulaması | React, TypeScript, Tailwind, Capacitor |
 | [Düğün Foto Paylaşım](https://github.com/uygun-rc/dugun-foto-paylasim) | Gerçek bir düğünde kullanıldı: misafirler QR kodla fotoğraf yükler, fotoğraflar Telegram botuyla çiftin özel grubuna HD düşer | React, Vite, Telegram Bot API, Firebase Hosting |
+| [Çağrı Kuyruğu](https://github.com/uygun-rc/cagri-kuyrugu) | Çağrı merkezi deneyimimden doğan tarayıcı oyunu: çağrıları müşteri kapatmadan doğru departmana aktar. [Oyna](https://uygun-rc.github.io/cagri-kuyrugu/) | React, TypeScript, Vite, Vitest |
 
 ## Kullandığım araçlar
 
@@ -42,6 +43,7 @@ I'm using my career break for focused self-development and I'm open to **junior 
 | [Break Queue](https://github.com/uygun-rc/mola-sirasi) | Real-time break queue used daily by teams at two companies: Google sign-in, admin panel, workspace transfer requests, rule-violation reports | React, Firebase Realtime DB, Auth, Hosting |
 | [Water Orders](https://github.com/uygun-rc/su-siparis) | Order, delivery, cash and pricing management for a water distributor; Android app | React, TypeScript, Tailwind, Capacitor |
 | [Wedding Photo Drop](https://github.com/uygun-rc/dugun-foto-paylasim) | Used at a real wedding: guests upload photos via QR code, a Telegram bot delivers them in HD to the couple's private group | React, Vite, Telegram Bot API, Firebase Hosting |
+| [Call Queue](https://github.com/uygun-rc/cagri-kuyrugu) | A browser game born from my call-center days: route calls to the right department before customers hang up. [Play](https://uygun-rc.github.io/cagri-kuyrugu/) | React, TypeScript, Vite, Vitest |
 
 ## Tools
 
