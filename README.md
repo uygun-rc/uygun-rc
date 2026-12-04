@@ -1,8 +1,8 @@
 # Merhaba, ben Recep Can 👋
 
-React, TypeScript ve Firebase ile gerçek kullanıcıların işine yarayan web ve mobil uygulamalar geliştiriyorum.
-Çağrı merkezi ve ağ operasyonlarında çalışırken gördüğüm sorunları yazılımla çözmeyi seviyorum.
-Şu an **Frontend Developer** olarak yeni bir rol arıyorum.
+Ankara Üniversitesi'nde Bilgisayar Teknolojisi öğrencisiyim. Teleperformance ve TurkNet'te 3 yılı aşkın müşteri hizmetleri deneyimim var.
+Müşterilerle çalışırken gördüğüm sorunları React, JavaScript ve Firebase ile yazdığım uygulamalarla çözüyorum.
+Şu an kariyer aramı kendimi geliştirmeye ayırıyorum ve İzmir'de (hibrit veya uzaktan) **junior yazılım (frontend), teknik destek veya IT** rollerine açığım.
 
 - 🌐 Portfolyo: [rcuygun.art](https://rcuygun.art)
 - 🎬 Yan uğraşım: kod editörü görünümlü şarkı sözü videoları ([u.ygunart](https://www.instagram.com/u.ygunart/))
@@ -17,7 +17,7 @@ React, TypeScript ve Firebase ile gerçek kullanıcıların işine yarayan web v
 
 ## Kullandığım araçlar
 
-JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacitor · Figma · Git
+JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacitor · C# · SQL · PHP · Figma · Git
 
 ---
 
@@ -26,9 +26,9 @@ JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacit
 
 # Hi, I'm Recep Can 👋
 
-I build web and mobile apps with React, TypeScript and Firebase that solve real problems for real users.
-My background in call-center operations and network operations taught me to spot workflow pain points and fix them with software.
-I'm currently looking for a **Frontend Developer** role.
+I'm a Computer Technology student at Ankara University with 3+ years of customer service experience at Teleperformance and TurkNet.
+I turn the problems I saw while working with customers into apps built with React, JavaScript and Firebase.
+I'm using my career break for focused self-development and I'm open to **junior software (frontend), technical support or IT roles** in İzmir (hybrid or remote).
 
 - 🌐 Portfolio: [rcuygun.art](https://rcuygun.art)
 - 🎬 Side project: code-editor style lyric videos ([u.ygunart](https://www.instagram.com/u.ygunart/))
@@ -43,6 +43,6 @@ I'm currently looking for a **Frontend Developer** role.
 
 ## Tools
 
-JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacitor · Figma · Git
+JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacitor · C# · SQL · PHP · Figma · Git
 
 </details>
