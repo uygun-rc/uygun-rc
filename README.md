@@ -30,7 +30,7 @@ JavaScript · TypeScript · React · Vite · Tailwind CSS · Firebase · Capacit
 
 I'm a Computer Technology student at Ankara University with 3+ years of customer service experience at Teleperformance and TurkNet.
 I turn the problems I saw while working with customers into apps built with React, JavaScript and Firebase.
-I'm using my career break for focused self-development and I'm open to **junior software (frontend), technical support or IT roles** in İzmir (hybrid or remote).
+I'm using my career break for focused self-development.
 
 - 🌐 Portfolio: [rcuygun.art](https://rcuygun.art)
 - 🎬 Side project: code-editor style lyric videos ([u.ygunart](https://www.instagram.com/u.ygunart/))
